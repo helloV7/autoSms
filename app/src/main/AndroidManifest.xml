@@ -21,7 +21,7 @@
         android:theme="@style/AppTheme"
         android:name=".app.MApplication"
         >
-        <meta-data android:name="BUGRPT_APPID"  android:value="YOUR_BUGRPT_APPID"/>
+        <meta-data android:name="BUGRPT_APPID"  android:value="${BUGRPT_APPID}"/>
 
         <activity android:name=".app.activity.MainActivity" android:screenOrientation="portrait">
             <intent-filter>
